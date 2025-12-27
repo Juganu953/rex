@@ -1,0 +1,12 @@
+2025-12-16 09:51:28.356 [info] 
+
+
+
+
+2025-12-16 09:51:28.372 [info] Extension host agent started.
+2025-12-16 09:51:31.364 [info] [127.0.0.1][6d8699ff][ManagementConnection] New connection established.
+2025-12-16 09:51:31.812 [info] [127.0.0.1][6eea7c63][ExtensionHostConnection] New connection established.
+2025-12-16 09:51:32.794 [info] [127.0.0.1][6eea7c63][ExtensionHostConnection] <1226> Launched Extension Host Process.
+2025-12-16 09:57:49.148 [info] [127.0.0.1][6d8699ff][ManagementConnection] The client has reconnected.
+2025-12-16 09:57:54.818 [info] [127.0.0.1][6eea7c63][ExtensionHostConnection] The client has reconnected.
+2025-12-16 12:18:15.812 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

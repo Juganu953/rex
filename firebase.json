@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "site": "arex-ltd-42154393-a701b",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "ssrarexltd42154393a701b",
+          "region": "europe-west1"
+        }
+      }
+    ]
+  }
+}

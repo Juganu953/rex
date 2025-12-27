@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "arex-ltd-42154393-a701b",
+  "private_key_id": "4d58290438c026f22856a3fd62a13e77c8fcb156",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCjQXIFGdfVTtvh\nZ5YlR1/L7vixn2QUbAr1AgnMZRaLOQHE401mPREg2M7xD4SRvZ8p+kYyNLVZDmYp\nuypw8rD4/MX2xIpnWSzbq+Q2SWZqqhXjDVA/1V9RIkQVnA8u168GlbFgAN0Unop4\nqy6PL+gWc68kZzYTQC0in5PUwC73Nt0NW/TgWmBaJ/TZnNiRRUjwjY1f/yYg0Esc\n3RWVefttMyeZIZbYu3LyeVYyTvJqBUQa5UMMsf5DDNp5qQ3vrptcZrR9HPSXTTce\njCe/MbRsC38EOEbgdBQU5OpJB3LvwRTq93rdGu+SIKUk5O0PytAIvUnEVFhQtOws\ndsmqSOadAgMBAAECggEAMgj+3x1ajx/KOD09QVOswp4NTrMhQzkR6qGjSye4Txc7\nuZJIyIry0vRgCHXPFbPeMklodj69Tfwhx6x7h356SvV93vHB0Yb9Pp5iJVk9sHdM\nmfgcnlPRENbFszHPXXXxSL1cTaY2G/mzSuR8MppmMWtnRGr1odTLgI8UCeKVAmMq\nSa+2sM/+GaGR9HAokhTjwrwpvlnsVkXMZB9192OVg56f8J9KxVzVUGhrYh0p3EEv\nDhyVlGJvVteF508tm00vWJFoTgobTr1hj+ektUO6jpRv3dNZYtPoX0fNkJZ7N9xL\nB9lxrvXXvJJ98Ksdgh/N8+NFTCjOaOG675qs1Bh96QKBgQDiYHCKMu8K/bcKu3Ik\nAG6xYB/cvFJz6cFDYPEC9Fxp+aUXnzRsGLv4w7EYbmbA1QBNbkweiaB7pgEDmmGd\nK62NKlyLdeNVxnZUKWak0eSTtqSGY6qve9QMZPkyWPIaFW9FVlgMBNnmsEu2E1GI\nKvuC3H2x1btIkn5B/y6Eli8P9wKBgQC4nnduPUdAvoG+U0MJKlKhW3XdxrpmtcUM\nc2dk5slWHrIWAGko9RLxfMlDd+M/thEuqPuxQfC1JQbIYg51MeITjTWPLN6AI9pS\n66YTwHVHBEhGa6UhCfb86kQbwNLYWfTI+gsCJggA+Y93TM1OWDAjcvFzSLsIbma9\n8L9hhBbBCwKBgQC5dkE9N9VXr90SUdeFX0VQ1GvGMBNtG4lWZkmOHhzIRdrXq3sL\nRIhbmhew6GIOgXMp/L8oFaEBLFOQXB604V/iU15Wc1K4p0uyT+jkB4G48t1/rI/e\nDRkAvojakrxmWkE7ES45SpAqyyx8Ev+tC2nbIEFqPKyfHEWMVEAMJ+6OqQKBgQCk\n3EV0ON5W74f2iG2VUqjlFEJFn/+2Vl03CBrtXLWv5MtMoGNHwsl+wdsMF5PjwdbI\nHvhbSrIDYKQU7pNQjhH/OZr5Vqz+KoX8hBgTDUrs9uL/l4Km5TockanuSps9vd68\nVaTc7084Z6J4eyne6xtZnHwGYY07MzMmLEUKdKTJDwKBgQCtYZ6InvXMKta3SXBp\nbu5pDLJbAjTtPbaGxw5WKbz1j5FcbCevC2aCaQWCaxqRHbafDlvtghWICcpszUul\nmsHSYW4Xj+1w9gxLJb5ovtJ2HEcv43L1fxJ+dpieVXEIjjJthKc+GZGe1+tns8Vw\nsqtbA+RcyT4TS0dYCmYbI7Uvaw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "github-deploy@arex-ltd-42154393-a701b.iam.gserviceaccount.com",
+  "client_id": "100104248959586770828",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/github-deploy%40arex-ltd-42154393-a701b.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

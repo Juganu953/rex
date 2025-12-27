@@ -1,0 +1,36 @@
+{
+  "sessionId": "9f26412f-65cf-4856-9c11-04281ad3723b",
+  "projectHash": "af628839d967459f8040905146d10d1331f2f20029a2eae4b65533fcb57cbaf5",
+  "startTime": "2025-12-15T05:31:03.745Z",
+  "lastUpdated": "2025-12-15T05:31:05.465Z",
+  "messages": [
+    {
+      "id": "fec424c1-fef3-4797-858e-0d1c20cd9b29",
+      "timestamp": "2025-12-15T05:31:03.745Z",
+      "type": "user",
+      "content": "datasource db {\n  provider = \"postgresql\"\n  url      = env(\"DATABASE_URL\")\n}"
+    },
+    {
+      "id": "aab48508-1392-4b81-9826-f45ba17be302",
+      "timestamp": "2025-12-15T05:31:05.465Z",
+      "type": "gemini",
+      "content": "Okay, I'm ready for your first command.",
+      "thoughts": [
+        {
+          "subject": "Considering Initial Setup",
+          "description": "I've reviewed the file structure and initial setup provided. Currently, I'm at a standstill, awaiting the first command from the user. My processing is halted until I receive further instructions, which will guide my next steps.",
+          "timestamp": "2025-12-15T05:31:05.424Z"
+        }
+      ],
+      "tokens": {
+        "input": 8058,
+        "output": 11,
+        "cached": 5545,
+        "thoughts": 28,
+        "tool": 0,
+        "total": 8097
+      },
+      "model": "gemini-2.5-flash"
+    }
+  ]
+}

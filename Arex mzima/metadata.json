@@ -1,0 +1,8 @@
+{
+  "name": "Arex Ltd",
+  "description": "Drive Customer Engagement Like Never Before. Arex Ltd is your all-in-one toolset to reach, engage, and convert more customers across WhatsApp, Email, and RCS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: arex-service
+  name: arex-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: arex-service
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: arex-service
+    spec:
+      containers:
+      - image: africa-south1-docker.pkg.dev/arex-ltd-42154393-a701b/arex-service/arex-service:v1
+        name: arex-service
+        resources: {}
+status: {}

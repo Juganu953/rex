@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "arex-ltd-42154393-a701b"
+  },
+  "targets": {
+    "arex-ltd-42154393-a701b": {
+      "hosting": {
+        "default": [
+          "arex-ltd-42154393-a701b"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

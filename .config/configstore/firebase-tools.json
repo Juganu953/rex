@@ -1,0 +1,54 @@
+{
+	"motd": {
+		"cloudBuildErrorAfter": 1594252800000,
+		"cloudBuildWarnAfter": 1590019200000,
+		"defaultNode10After": 1594252800000,
+		"minVersion": "3.0.5",
+		"node8DeploysDisabledAfter": 1613390400000,
+		"node8RuntimeDisabledAfter": 1615809600000,
+		"node8WarnAfter": 1600128000000,
+		"fetched": 1766760456585
+	},
+	"apiEnablementCache": {
+		"arex-ltd-42154393-a701b": {
+			"cloudresourcemanager.googleapis.com": true
+		}
+	},
+	"activeProjects": {
+		"/home/juliusgawo6": "arex-ltd-42154393-a701b",
+		"/home/juliusgawo6/arex-admin-ui": "arex-ltd-42154393-a701b",
+		"/home/juliusgawo6/arex-backend": "prod"
+	},
+	"loginScopes": [
+		"email",
+		"openid",
+		"https://www.googleapis.com/auth/cloudplatformprojects.readonly",
+		"https://www.googleapis.com/auth/firebase",
+		"https://www.googleapis.com/auth/cloud-platform"
+	],
+	"additionalAccounts": [],
+	"activeAccounts": {},
+	"gemini": true,
+	"usage": false,
+	"user": {
+		"iss": "accounts.google.com",
+		"azp": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"aud": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"sub": "115691999208055982204",
+		"email": "juliusgawo6@gmail.com",
+		"email_verified": true,
+		"at_hash": "yPBRs1TpM1x4KLxgv-p1zw",
+		"iat": 1766550177,
+		"exp": 1766553777
+	},
+	"tokens": {
+		"expires_at": 1766785863295,
+		"refresh_token": "1//03ASuM5Yy_5e8CgYIARAAGAMSNwF-L9IrTbxHIjjm3v-MoUC7DRFOy-Z8tUKPUmnN76HMC8Ji2UlwaQckppUVOFi_b-dyMxHTy9w",
+		"scopes": [],
+		"access_token": "ya29.a0Aa7pCA_30E7bposD7_t3FRwQYCEMNZ0Rm0j7f4Qn6d7QWqIrZZeIlBWx0x9T51D13rT2Fvt0bD95_Qn2ssbZTSnj_4t8mbhNiC3qnwBG95rkYrUtwsiAYyinx16j7kiUHbFtPmSCKtVKUvFbX3DBjnOKcp_n0WTYOB_5SsNbYb_r6AIKZ0TvcH-flWXy8pva6ba0sL1w2F2znwaCgYKAfQSARQSFQHGX2MiN3nbctHtgBd3rzFu44iX7g0213",
+		"expires_in": 3599,
+		"scope": "https://www.googleapis.com/auth/cloud-platform https://www.googleapis.com/auth/cloudplatformprojects.readonly https://www.googleapis.com/auth/firebase https://www.googleapis.com/auth/userinfo.email openid",
+		"token_type": "Bearer",
+		"id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjZhOTA2ZWMxMTlkN2JhNDZhNmE0M2VmMWVhODQyZTM0YThlZTA4YjQiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhY2NvdW50cy5nb29nbGUuY29tIiwiYXpwIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwiYXVkIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwic3ViIjoiMTE1NjkxOTk5MjA4MDU1OTgyMjA0IiwiZW1haWwiOiJqdWxpdXNnYXdvNkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiYXRfaGFzaCI6ImlBd2pEaTZRaWN0ejZBWTdoVGVCLVEiLCJpYXQiOjE3NjY3ODIyNjQsImV4cCI6MTc2Njc4NTg2NH0.w8yWOqRMMC48KvOIrM1ULRxU_SwSFKOz81VF7s9lweKQkwz8pfF_wtJLBN9Qo_HU4ZHkHpOLsY1tYY9rw_yN87iSHEkwPOlpx2Kpzhqx8ppwFlVjX9oZLVzHfgkF8gjR-U-kkYhrcsIsjshZuNXUc14MNKLrK66C-n6aC8Cq1ptvO1CHzql6uU5Mvwa65ZQg5uKbMgX13S7Vy8pXVqqDSOXliRSaHG-cwscqRpuQkjJEjxXw4hLqvX_7vpSJv-x_fFN18CFNNY2p6wUFN2F32KZqcdW7ul1PI49O5Q6mSLytKurfjcTmXwI2LJW0itNUT9CHBa77KE31r5fYApjR7w"
+	}
+}

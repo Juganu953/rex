@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "arex-ltd-42154393-a701b",
+  "private_key_id": "09b5a44c2322f7c619b419c7bee580d53ef8e90d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCfscIJzxIQ+8n9\nzBSJSvXI/7SpiSgSnPUT3Kj//yVt83AFXsd8hPuKtM7EauN+XqjBp6OH5DAczqq+\n63UY5xGeLKnbenIwehQP/E+Wrk765/12/FmAkT0Sr50NECZI56baovokdP0B7s1x\nLukkqQ3O0tNXUiDbB9Dbhj7XpgC7z/eUX6s6RpVV1lXbUcoNolqfkz8eOV66RZ1+\nrCEFbt4ki76eYcE2E++QYxzbJfaoaJGSDt3lIEIC1s1ZX1ZWOThJ6NThOLlDpaQN\nZqQD2dAyMy56rU0UAvBQrAx0IwFZSkp+MXSeijKL8SyX7hpeDlMuAa9iBpeLzac7\nXVbRb2C7AgMBAAECggEADrcbkTnSiVwaTde7YLdWlLHzXNf1qFlsP+tKa2SAd3RC\nM0x7h17dqvdkQjczRVbFqCqhaAk/4bethjA+NxA70F5/PGk5Enx9UsfGMbVYM8ii\n048HVFCN1yX1i9mcHYWzG1x/PlLFaaMurSpMc4NccV19+gLoYiaDOWdSbR6v3J50\n6oSDjfRvhUqVWpj6l2wb9vzW3c0FpD/Iwiwy6Yo7JxbBtdDRTksSYfBxrtXSqhQX\nDNZc3qctjFExyhMZ2nQz7OOXPYewGwEY30nwkWRjNUdOYajrXaodFM2Tk56O+rv4\n5QbSdMr6FCHnMAjbMgiF3OxG5xeUWsNV2kCuVy24mQKBgQDalvS9nttsKQUz93f4\nbVc7TcRqbBCNslNbTnlLKm/cRUdo910OXq5O0cevcHynGVfGLRN9wklTD95WA8Oi\nhgK7cdBU7qchy5K2MPpvBXLltNs5zA3ldixCHsjIDa1lbYrgV2acASdyUKnYBLqo\nh1/fT7fMU/+Y5TQ7faUuO39b1wKBgQC7Bm3D6rC/NXXWQbDRkRZ0xqVrwDIU2Ghm\n/FBLKasASkQWuD/JY4aqEfSXiqUtewZnOjEY9fIDRp6B9pJr+q+10FvPuPZUFIfv\nEvIVkV+590fyRGuPL2OvIYoPZyyg6R8bbmcqBaZJEMLYM7v6C8Rfi0fm5ZDU7GNj\ncyxT1KGlvQKBgBotCZHLfCsvnlfiwpMVROTtIyA7YKAXQrQkaZH+uvZ9tVd0h8g4\nvlbh+C+iIMtB1aj9rN/abD1uIQnb2YmU0q7vqisBiTIa1q7KnrK8zE2FotsA/IkF\n5bblSNXsDV+gBolm7fqwiLC/yBb+OfwEeg6b1T66sFj22ZJmMWmf5lhxAoGAaioi\nEP6eSkw8kd1EVBH6H1vL9zhotXCLAzrjEWebzFRcBlGc0+MNRGlg4M0xKnoVjm94\nA2VJdhaWT8v6HhV1vM2D8IxcOCpXZ5znktqs7lGyo5G3RNZvzbBKQKgeq1Dp+ZZY\nNYBzfjJniHcFk9EuLdZQgH98EYIGgSOV3BhtkjkCgYA/PUkzJcD7ZOHZguGF2CJo\n909EIh+Z0j3O4E22XbkYstEbpJStRP2LHX6laZmY3E8Bp9VqwEjOXBnuQjXanrIt\nk1gdVxt9sxsb9hLxrlgJUlcOPngG/mFhrjA7TYLWu0VWxIqNPfFnSahTG5eHjhR/\nqTrUgx5GDNCMo4kFD1Ro1A==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firestone-admin@arex-ltd-42154393-a701b.iam.gserviceaccount.com",
+  "client_id": "117197709326246275552",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firestone-admin%40arex-ltd-42154393-a701b.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

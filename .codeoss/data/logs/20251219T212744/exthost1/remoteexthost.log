@@ -1,0 +1,89 @@
+2025-12-19 21:28:02.739 [info] Extension host with pid 21065 started
+2025-12-19 21:28:02.739 [error] Error: EEXIST: file already exists, open '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock'
+2025-12-19 21:28:02.740 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': Could not acquire lock, checking if the file is stale.
+2025-12-19 21:28:02.741 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': The pid 14305 appears to be gone.
+2025-12-19 21:28:02.741 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': Deleting a stale lock.
+2025-12-19 21:28:02.758 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': Lock acquired.
+2025-12-19 21:28:04.392 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onView:cloudcode.gemini.chatView'
+2025-12-19 21:28:04.394 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-19 21:28:04.394 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onTerminalProfile:cloudshell.default'
+2025-12-19 21:28:05.767 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-12-19 21:28:05.781 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2025-12-19 21:28:06.332 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-12-19 21:28:06.332 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-19 21:28:06.979 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-12-19 21:28:06.980 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-12-19 21:28:06.981 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-12-19 21:28:09.421 [info] ExtensionService#_doActivateExtension vscjava.vscode-maven, startup: true, activationEvent: 'workspaceContains:**/pom.xml'
+2025-12-19 21:28:09.422 [info] ExtensionService#_doActivateExtension Oracle.oracle-java, startup: true, activationEvent: 'workspaceContains:**/*.java'
+2025-12-19 21:28:09.629 [error] Activating extension Oracle.oracle-java failed due to an error:
+2025-12-19 21:28:09.629 [error] Error: Cannot find module 'vscode-languageclient'
+Require stack:
+- /home/juliusgawo6/.codeoss/extensions/oracle.oracle-java-25.0.0-universal/out/launchConfigurations.js
+- /home/juliusgawo6/.codeoss/extensions/oracle.oracle-java-25.0.0-universal/out/extension.js
+- /google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js
+	at Function.<anonymous> (node:internal/modules/cjs/loader:1365:15)
+	at t._resolveFilename (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:209:22931)
+	at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+	at Function.<anonymous> (node:internal/modules/cjs/loader:1175:37)
+	at e._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:391:5984)
+	at t._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:209:22649)
+	at r._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:201:25846)
+	at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+	at Module.require (node:internal/modules/cjs/loader:1445:12)
+	at require (node:internal/modules/helpers:135:16)
+	at Object.<anonymous> (/home/juliusgawo6/.codeoss/extensions/oracle.oracle-java-25.0.0-universal/out/launchConfigurations.js:34:33)
+	at Module._compile (node:internal/modules/cjs/loader:1688:14)
+	at Object..js (node:internal/modules/cjs/loader:1820:10)
+	at Module.load (node:internal/modules/cjs/loader:1423:32)
+	at Function.<anonymous> (node:internal/modules/cjs/loader:1246:12)
+	at e._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:391:5984)
+	at t._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:209:22649)
+	at r._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:201:25846)
+	at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+	at Module.require (node:internal/modules/cjs/loader:1445:12)
+	at require (node:internal/modules/helpers:135:16)
+	at Object.<anonymous> (/home/juliusgawo6/.codeoss/extensions/oracle.oracle-java-25.0.0-universal/out/extension.js:25:30)
+	at Module._compile (node:internal/modules/cjs/loader:1688:14)
+	at Object..js (node:internal/modules/cjs/loader:1820:10)
+	at Module.load (node:internal/modules/cjs/loader:1423:32)
+	at Function.<anonymous> (node:internal/modules/cjs/loader:1246:12)
+	at e._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:391:5984)
+	at t._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:209:22649)
+	at r._load (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:201:25846)
+	at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+	at Module.require (node:internal/modules/cjs/loader:1445:12)
+	at require (node:internal/modules/helpers:135:16)
+	at lJ.Cb (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:240:1253)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-19 21:28:10.723 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-19 21:28:12.096 [info] Eager extensions activated
+2025-12-19 21:28:12.097 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2025-12-19 21:28:12.098 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-19 21:28:12.098 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2025-12-19 21:28:12.098 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-19 21:28:13.006 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-19 21:28:16.949 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-12-19 21:28:41.568 [error] Error: unauthorized.
+	at e.Authorization.authorize (/google/devshell/editor/code-oss-for-cloud-shell/extensions/cloud-shell/dist/extension.js:1:6008)
+	at async Kb.h (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:112:41557)
+	at async t.CloudShellTheiaAuth.promptForOrGetAuth (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:11820025)
+	at async t.CloudShellTheiaAuth.runAuthorization (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:11819689)
+	at async t.CloudShellTheiaAuth.checkAuthorization (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:11819605)
+	at async t.CloudShellAuthProvider.checkAuthorization (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:11785747)
+	at async t.setGcloudStateContext (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:11764758)
+	at async /google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12473805
+	at async t.Startup.event (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12502281)
+	at async t.globalActivate (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12473738)
+	at async t.Startup.event (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12502281)
+	at async /google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12471210
+	at async t.Startup.event (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12502281)
+	at async t.activate (/google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/dist/extension.js:2:12471045)
+	at async _b.n (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+	at async _b.m (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+	at async _b.l (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:112:12801) cloudshell.authorize {"value":"google.cloud-shell","_lower":"google.cloud-shell"}
+2025-12-19 21:28:41.577 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'

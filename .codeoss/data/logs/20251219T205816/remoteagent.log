@@ -1,0 +1,11 @@
+2025-12-19 20:58:16.439 [info] 
+
+
+
+
+2025-12-19 20:58:16.439 [info] Extension host agent started.
+2025-12-19 20:58:24.899 [info] [127.0.0.1][c278082f][ExtensionHostConnection] New connection established.
+2025-12-19 20:58:24.901 [info] [127.0.0.1][93fd187a][ManagementConnection] New connection established.
+2025-12-19 20:58:25.874 [info] [127.0.0.1][c278082f][ExtensionHostConnection] <14305> Launched Extension Host Process.
+2025-12-19 21:00:16.139 [info] [127.0.0.1][93fd187a][ManagementConnection] The client has reconnected.
+2025-12-19 21:00:16.961 [info] [127.0.0.1][c278082f][ExtensionHostConnection] The client has reconnected.

@@ -1,0 +1,12 @@
+2025-12-20 11:58:54.407 [info] 
+
+
+
+
+2025-12-20 11:58:54.432 [info] Extension host agent started.
+2025-12-20 11:59:18.744 [info] [127.0.0.1][1e218d42][ManagementConnection] New connection established.
+2025-12-20 11:59:19.131 [info] [127.0.0.1][846e98e2][ExtensionHostConnection] New connection established.
+2025-12-20 11:59:20.230 [info] [127.0.0.1][846e98e2][ExtensionHostConnection] <1455> Launched Extension Host Process.
+2025-12-20 12:06:22.506 [info] [127.0.0.1][1e218d42][ManagementConnection] The client has reconnected.
+2025-12-20 12:06:22.514 [info] [127.0.0.1][846e98e2][ExtensionHostConnection] The client has reconnected.
+2025-12-20 12:08:58.124 [info] [127.0.0.1][1e218d42][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.

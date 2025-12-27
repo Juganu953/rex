@@ -1,0 +1,6 @@
+2025-12-20 04:17:56.118 [info] Extension host with pid 1826 started
+2025-12-20 04:17:56.138 [error] Error: EEXIST: file already exists, open '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock'
+2025-12-20 04:17:56.157 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': Could not acquire lock, checking if the file is stale.
+2025-12-20 04:17:56.158 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': The pid 24666 appears to be gone.
+2025-12-20 04:17:56.158 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': Deleting a stale lock.
+2025-12-20 04:17:56.167 [info] Lock '/home/juliusgawo6/.codeoss/data/User/workspaceStorage/4f7ccfab/vscode.lock': Lock acquired.

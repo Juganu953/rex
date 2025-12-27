@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 2
+    },
+    "auditLog": "/home/juliusgawo6/.codeoss/data/User/workspaceStorage/-3a614a0b/redhat.java/.ccef472f0c146556426950045d9ec746d317fc4a-audit.json",
+    "files": [
+        {
+            "date": 1765365112257,
+            "name": "/home/juliusgawo6/.codeoss/data/User/workspaceStorage/-3a614a0b/redhat.java/client.log.2025-12-10",
+            "hash": "fa4f8f7ea53015e43aa90239955b64176345f47476ef359c11aad60bc87806a7"
+        }
+    ],
+    "hashType": "sha256"
+}

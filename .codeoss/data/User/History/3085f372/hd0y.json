@@ -1,0 +1,26 @@
+"configurations": [
+  {
+    "name": "Deploy Cloud Function",
+    "type": "cloudcode.cloudfunctions",
+    "request": "launch",
+    "functionName": "function-hello-world",
+    "gen": "GEN_2",
+    "entryPoint": "helloHttp",
+    "runtime": "nodejs18",
+    "region": "us-central1",
+    "projectId": "my-gcp-project",
+    "sourceLocation": "./functions/hello-world",
+    "triggerHttp": true,
+    "memory": "256MB",
+    "timeout": "60s",
+    "environmentVariables": {
+      "ENV": "production",
+      "LOG_LEVEL": "info"
+    },
+    "serviceAccountEmail": "my-service-account@my-gcp-project.iam.gserviceaccount.com",
+    "labels": {
+      "team": "backend",
+      "env": "prod"
+    }
+  }
+]

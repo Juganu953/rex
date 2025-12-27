@@ -1,0 +1,11 @@
+2025-12-19 21:37:42.447 [info] 
+
+
+
+
+2025-12-19 21:37:42.462 [info] Extension host agent started.
+2025-12-19 21:37:42.915 [error] [127.0.0.1][6ca5a054][ManagementConnection] Unknown reconnection token (never seen).
+2025-12-19 21:37:43.475 [error] [127.0.0.1][550f6b99][ExtensionHostConnection] Unknown reconnection token (never seen).
+2025-12-19 21:37:46.243 [info] [127.0.0.1][0edb5f3b][ManagementConnection] New connection established.
+2025-12-19 21:37:46.587 [info] [127.0.0.1][bb44a113][ExtensionHostConnection] New connection established.
+2025-12-19 21:37:47.524 [info] [127.0.0.1][bb44a113][ExtensionHostConnection] <22637> Launched Extension Host Process.
